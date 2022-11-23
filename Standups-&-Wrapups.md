@@ -4,6 +4,7 @@ Als tweedejaars, moeten wij een teamlead zijn voor de eerstejaars studenten. Hie
 Op maandag 21 november, hebben wij geen standups gehouden, aangezien deze studenten druk bezig waren met hun opdracht waar ze moesten gaan schetsen. 
 
 ## Woensdag Standup - 23 november 2022
+Op woensdag 23 november, hebben wij een aantal standups gehouden met studenten. Hierbij zijn de studenten nog niet echt begonnen aan de opdracht voor de opdrachtgever, aangezien ze druk bezig waren met hun living styleguide. Ik had van een aantal studenten gehoord dat ze zijn geswitched van user stories en/of dat de studenten hun code opnieuw gaan schrijven. Denk hierbij aan dat ze mobile first gaan beginnen inplaats van desktop first.
 
 ## Vrijdag Wrapup - 25 november 2022
 
