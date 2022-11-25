@@ -7,6 +7,9 @@ Op maandag 21 november, hebben wij geen standups gehouden, aangezien deze studen
 Op woensdag 23 november, hebben wij een aantal standups gehouden met studenten. Hierbij zijn de studenten nog niet echt begonnen aan de opdracht voor de opdrachtgever, aangezien ze druk bezig waren met hun living styleguide. Ik had van een aantal studenten gehoord dat ze zijn geswitched van user stories en/of dat de studenten hun code opnieuw gaan schrijven. Denk hierbij aan dat ze mobile first gaan beginnen inplaats van desktop first.
 
 ## Vrijdag Wrapup - 25 november 2022
+Vandaag heb ik de studenten een aantal code reviews gegeven. Hierbij heb ik ze wat feedback gegeven op basis van hun code. Er was een student die nog de var keyword gebruikte inplaats van let. Hierbij heb ik hem wat feedback gegeven. Verder gaat het goed met de studenten en zijn ze goed bezig voor hen project.
+
+<img width="930" alt="Screenshot 2022-11-25 at 09 40 23" src="https://user-images.githubusercontent.com/34651215/203937833-4951ec32-0cb4-47d3-ac53-f64acde330f8.png">
 
 ## Maandag Standup - 28 november 2022
 
