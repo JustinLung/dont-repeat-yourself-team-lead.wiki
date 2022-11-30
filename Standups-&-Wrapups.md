@@ -12,6 +12,7 @@ Vandaag heb ik de studenten een aantal code reviews gegeven. Hierbij heb ik ze w
 <img width="930" alt="Screenshot 2022-11-25 at 09 40 23" src="https://user-images.githubusercontent.com/34651215/203937833-4951ec32-0cb4-47d3-ac53-f64acde330f8.png">
 
 ## Maandag Standup - 28 november 2022
+Vandaag hadden we weer eens standups gehouden bij de studenten. Deze studenten waren weer eens goed bezig met het project. Dit is de laatste week, dus ze zijn hard bezig met de puntjes op de i te zetten. 
 
 ## Woendag Standup - 30 november 2022
 
