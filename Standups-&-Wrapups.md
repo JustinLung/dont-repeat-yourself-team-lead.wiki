@@ -15,5 +15,6 @@ Vandaag heb ik de studenten een aantal code reviews gegeven. Hierbij heb ik ze w
 Vandaag hadden we weer eens standups gehouden bij de studenten. Deze studenten waren weer eens goed bezig met het project. Dit is de laatste week, dus ze zijn hard bezig met de puntjes op de i te zetten. 
 
 ## Woendag Standup - 30 november 2022
+Vandaag hadden deze studenten weer geen vragen. Ze zijn goed bezig voor het project. Ik had bij een aantal studenten hun werk gekeken. Deze studenten hebben super mooie dingen gemaakt waarbij ik echt impressed ben. Ik hoop dat zij tijdens de wrapup een user story kunnen afronden.
 
 ## Vrijdag Wrapup - 2 december 2022 
