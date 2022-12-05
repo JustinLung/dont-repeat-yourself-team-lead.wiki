@@ -18,3 +18,4 @@ Vandaag hadden we weer eens standups gehouden bij de studenten. Deze studenten w
 Vandaag hadden deze studenten weer geen vragen. Ze zijn goed bezig voor het project. Ik had bij een aantal studenten hun werk gekeken. Deze studenten hebben super mooie dingen gemaakt waarbij ik echt impressed ben. Ik hoop dat zij tijdens de wrapup een user story kunnen afronden.
 
 ## Vrijdag Wrapup - 2 december 2022 
+Tijdens de wrapup, hebben Shauri en ik gekeken naar de user stories van het project. Hierbij hebben wij een aantal user stories in het kanban board naar in progress gezet en een aantal user stories erbij toegevoegd.
